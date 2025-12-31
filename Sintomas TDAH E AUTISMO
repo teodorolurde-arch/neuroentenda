@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>NeuroEntenda - Loja Educativa</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {font-family:Arial, sans-serif;margin:0;background:#eef1f5;}
+header {background:#4f73ff;color:#fff;padding:20px;text-align:center;}
+section {max-width:900px;margin:20px auto;background:#fff;padding:20px;border-radius:8px;}
+.produto {border:1px solid #ddd;padding:15px;border-radius:6px;margin-bottom:15px;}
+.botao {background:#4f73ff;color:#fff;padding:10px 15px;border:none;border-radius:5px;text-decoration:none;}
+footer {text-align:center;padding:15px;color:#666;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>NeuroEntenda</h1>
+<p>Materiais educativos sobre TDAH e Autismo</p>
+</header>
+
+<section>
+<h2>Produtos Digitais</h2>
+
+<div class="produto">
+<h3>Planner de Rotina para TDAH</h3>
+<p>Organize tarefas, horários e metas semanais.</p>
+<p><strong>R$ 19,90</strong></p>
+<a class="botao" href="https://wa.me/55SEUNUMEROAQUI?text=Quero%20comprar%20o%20Planner%20TDAH">Comprar</a>
+</div>
+
+<div class="produto">
+<h3>E-book: Entendendo o Autismo</h3>
+<p>Guia educativo para famílias e educadores.</p>
+<p><strong>R$ 29,90</strong></p>
+<a class="botao" href="https://wa.me/55SEUNUMEROAQUI?text=Quero%20comprar%20o%20E-book%20Autismo">Comprar</a>
+</div>
+
+</section>
+
+<section>
+<h2>Aviso Legal</h2>
+<p>Este site é educativo e não substitui avaliação médica ou psicológica.</p>
+</section>
+
+<footer>
+© 2025 NeuroEntenda
+</footer>
+
+</body>
+</html>
